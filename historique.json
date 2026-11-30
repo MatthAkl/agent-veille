@@ -154,5 +154,47 @@
     "titre": "OnCue: Generating Safety-Critical Driving Scenarios under Occlusion with Temporal Control",
     "domaine": "Robotique / voiture autonome",
     "date_envoi": "2026-11-26"
+  },
+  {
+    "lien": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
+    "titre": "Data Engineering Weekly #298",
+    "domaine": "Data engineering / BI",
+    "date_envoi": "2026-11-30"
+  },
+  {
+    "lien": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "titre": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-11-30"
+  },
+  {
+    "lien": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "titre": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-11-30"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2611.37954v1",
+    "titre": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-11-30"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2611.37946v1",
+    "titre": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-11-30"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2611.37689v1",
+    "titre": "The Spindle Lidar Codec: Point Cloud Compression for Spinning Lidars",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-11-30"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2611.36861v1",
+    "titre": "UltimateFlow: Frame-Guided Event Optical Flow with Depth Foundation Priors",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-11-30"
   }
 ]
