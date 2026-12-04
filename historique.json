@@ -196,5 +196,41 @@
     "titre": "UltimateFlow: Frame-Guided Event Optical Flow with Depth Foundation Priors",
     "domaine": "Robotique / voiture autonome",
     "date_envoi": "2026-11-30"
+  },
+  {
+    "lien": "https://huggingface.co/blog/qwen4",
+    "titre": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-04"
+  },
+  {
+    "lien": "https://huggingface.co/blog/allenai/molmo3",
+    "titre": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-04"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.06316v1",
+    "titre": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-04"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.06320v1",
+    "titre": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-04"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.06035v1",
+    "titre": "A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-04"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.05069v1",
+    "titre": "CAMEO: Context-Aware Multimodal End-to-End Optimal Control",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-04"
   }
 ]
