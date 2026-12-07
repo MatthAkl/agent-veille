@@ -232,5 +232,47 @@
     "titre": "CAMEO: Context-Aware Multimodal End-to-End Optimal Control",
     "domaine": "Robotique / voiture autonome",
     "date_envoi": "2026-12-04"
+  },
+  {
+    "lien": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
+    "titre": "Data Engineering Weekly #299",
+    "domaine": "Data engineering / BI",
+    "date_envoi": "2026-12-07"
+  },
+  {
+    "lien": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+    "titre": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-07"
+  },
+  {
+    "lien": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "titre": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-07"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.07985v1",
+    "titre": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-07"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.07983v1",
+    "titre": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-07"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.07348v1",
+    "titre": "Multi-Evidence Attention for Autonomous Driving Planners",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-07"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.07032v1",
+    "titre": "NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-07"
   }
 ]
