@@ -274,5 +274,47 @@
     "titre": "NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving",
     "domaine": "Robotique / voiture autonome",
     "date_envoi": "2026-12-07"
+  },
+  {
+    "lien": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
+    "titre": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
+    "domaine": "Data engineering / BI",
+    "date_envoi": "2026-12-10"
+  },
+  {
+    "lien": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "titre": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-10"
+  },
+  {
+    "lien": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "titre": "The Open Data Behind Nemotron Models",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-10"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.15490v1",
+    "titre": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-10"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.15485v1",
+    "titre": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-10"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.15210v1",
+    "titre": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-10"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.13865v1",
+    "titre": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-10"
   }
 ]
