@@ -316,5 +316,41 @@
     "titre": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
     "domaine": "Robotique / voiture autonome",
     "date_envoi": "2026-12-10"
+  },
+  {
+    "lien": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
+    "titre": "Data Engineering Weekly #300",
+    "domaine": "Data engineering / BI",
+    "date_envoi": "2026-12-15"
+  },
+  {
+    "lien": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "titre": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-15"
+  },
+  {
+    "lien": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "titre": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-15"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.19038v1",
+    "titre": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-15"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.19012v1",
+    "titre": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-15"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.17894v1",
+    "titre": "RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-15"
   }
 ]
