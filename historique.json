@@ -352,5 +352,41 @@
     "titre": "RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation",
     "domaine": "Robotique / voiture autonome",
     "date_envoi": "2026-12-15"
+  },
+  {
+    "lien": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "titre": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-17"
+  },
+  {
+    "lien": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "titre": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-17"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.27228v1",
+    "titre": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-17"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.27224v1",
+    "titre": "NanoRelive: Interactive Video Replay in Real Time",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-17"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.26305v1",
+    "titre": "Overtaking at Highway Speed: A Maneuver-Aware Decision Layer for Autoware",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-17"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.24759v1",
+    "titre": "FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-17"
   }
 ]
