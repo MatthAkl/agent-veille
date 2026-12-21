@@ -388,5 +388,53 @@
     "titre": "FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications",
     "domaine": "Robotique / voiture autonome",
     "date_envoi": "2026-12-17"
+  },
+  {
+    "lien": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
+    "titre": "[From the Archives] Data Engineering After AI",
+    "domaine": "Data engineering / BI",
+    "date_envoi": "2026-12-21"
+  },
+  {
+    "lien": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
+    "titre": "DEW 2027 Predictions — The Year the Data Architecture Changes",
+    "domaine": "Data engineering / BI",
+    "date_envoi": "2026-12-21"
+  },
+  {
+    "lien": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "titre": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-21"
+  },
+  {
+    "lien": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "titre": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-21"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.31363v1",
+    "titre": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-21"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.31360v1",
+    "titre": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-21"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.30369v1",
+    "titre": "Learning Occlusion-Aware Driving with Self-Play: Seeing Less Does Not Teach More",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-21"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.29704v1",
+    "titre": "SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-21"
   }
 ]
