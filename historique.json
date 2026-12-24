@@ -436,5 +436,47 @@
     "titre": "SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving",
     "domaine": "Robotique / voiture autonome",
     "date_envoi": "2026-12-21"
+  },
+  {
+    "lien": "https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a",
+    "titre": "[From the Archives] Thinking Like a Data Engineer",
+    "domaine": "Data engineering / BI",
+    "date_envoi": "2026-12-24"
+  },
+  {
+    "lien": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "titre": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-24"
+  },
+  {
+    "lien": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "titre": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-24"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.39740v1",
+    "titre": "ALBUM: Asset Localization By Unified Matching",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-24"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.39669v1",
+    "titre": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-24"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.38555v1",
+    "titre": "AutoSandbox: Driving Logs as Sandboxes for Efficient Reinforcement Learning of End-to-End Driving",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-24"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.37560v1",
+    "titre": "CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-24"
   }
 ]
