@@ -478,5 +478,29 @@
     "titre": "CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication",
     "domaine": "Robotique / voiture autonome",
     "date_envoi": "2026-12-24"
+  },
+  {
+    "lien": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "titre": "Endings and Beginnings",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-28"
+  },
+  {
+    "lien": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "titre": "Quoting Sholto Douglas, Anthropic",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-28"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.41456v1",
+    "titre": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-28"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.41453v1",
+    "titre": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-28"
   }
 ]
