@@ -502,5 +502,41 @@
     "titre": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
     "domaine": "Vision par ordinateur",
     "date_envoi": "2026-12-28"
+  },
+  {
+    "lien": "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "titre": "Jarvis",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-31"
+  },
+  {
+    "lien": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "titre": "Datasette video advent calendar retrospective",
+    "domaine": "Agents IA / LLM",
+    "date_envoi": "2026-12-31"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.49134v1",
+    "titre": "Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-31"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.49149v1",
+    "titre": "Weight-Space 3D Object Localization on Real-World NeRFs",
+    "domaine": "Vision par ordinateur",
+    "date_envoi": "2026-12-31"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.47804v1",
+    "titre": "StreetWorld: A Photorealistic Closed-Loop Simulator for Benchmarking Autonomous Driving",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-31"
+  },
+  {
+    "lien": "https://arxiv.org/abs/2612.46121v1",
+    "titre": "SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving",
+    "domaine": "Robotique / voiture autonome",
+    "date_envoi": "2026-12-31"
   }
 ]
